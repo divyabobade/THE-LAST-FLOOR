@@ -2,9 +2,16 @@ THE LAST FLOOR 🎮
 
 A 2D horror puzzle game developed as a group project using Godot Engine.
 
-🎮 Play the Game
+🎬 Game Trailer
 
-[Play THE LAST FLOOR](https://anuradhawagh.itch.io/the-last-floor)
+Watch the official gameplay trailer:
+
+[THE LAST FLOOR – Game Trailer](https://youtu.be/U-boUX9ZpA8)
+
+ 🎮 Play the Game
+
+[Play THE LAST FLOOR on itch.io](https://anuradhawagh.itch.io/the-last-floor)
+
 
 📖 About the Game
 
